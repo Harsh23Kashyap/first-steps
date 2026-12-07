@@ -1,0 +1,31 @@
+{
+  "checks": {
+    "chains": 1458,
+    "paths": 1458,
+    "static_trajectory_points": 186624,
+    "telescoping_checks": 34992,
+    "bellman_states": 5184,
+    "contexts": 1296
+  },
+  "corruptions": [
+    {
+      "mutation": "stationary_gain",
+      "rejected": true
+    },
+    {
+      "mutation": "finite_cost",
+      "rejected": true
+    },
+    {
+      "mutation": "algorithm_choice",
+      "rejected": true
+    },
+    {
+      "mutation": "adaptive_choice",
+      "rejected": true
+    }
+  ],
+  "raw_sha256": "605aa921593aae9a4449ddc15353109c1b16c7bac58bbbd82f1c18ea7a698200",
+  "elapsed_seconds": 8.231182750001608,
+  "method": "Tree-theorem stationary probabilities, recursive matrix powers, backward static values, Bellman and exact path certificates; no runner import"
+}

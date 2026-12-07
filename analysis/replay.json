@@ -1,0 +1,8 @@
+{
+  "exit_code": 0,
+  "elapsed_seconds": 3.4259737499960465,
+  "before_sha256": "605aa921593aae9a4449ddc15353109c1b16c7bac58bbbd82f1c18ea7a698200",
+  "after_sha256": "605aa921593aae9a4449ddc15353109c1b16c7bac58bbbd82f1c18ea7a698200",
+  "byte_identical": true,
+  "fresh_environment": false
+}

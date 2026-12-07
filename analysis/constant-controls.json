@@ -1,0 +1,11 @@
+{
+  "constant_costs": [
+    "0",
+    "3/2"
+  ],
+  "families": 54,
+  "initialized_paths": 2916,
+  "finite_cost_checks": 69984,
+  "all_exact_known_answers": true,
+  "scope": "Auxiliary frozen-form constant/zero-cost controls, separate from primary cohort"
+}
