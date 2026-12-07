@@ -1,0 +1,12 @@
+{
+  "sealed_utc": "2026-12-07T23:18:53.553648+00:00",
+  "stage": "before_runner_implementation_and_scoring",
+  "sha256": {
+    "PROTOCOL.md": "337effdf3ca331a467b5e8c7734119a4068e22a008e4042387d56bd162caef60",
+    "inputs/families.json": "a292b1f2c16084fa909b2eb8aa90891e6fea24c32710106e78b1859496647fc7"
+  },
+  "families": 54,
+  "static_chains": 1458,
+  "initialized_paths": 1458,
+  "contexts": 1296
+}
